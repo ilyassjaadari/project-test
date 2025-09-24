@@ -12,9 +12,8 @@ the design is a test for Wokwi platform
 
 
 ## How to test
-
-Explain how to use your project
+ it only a test for WOkwi
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+List external hardware used in your project (e.g. PMOD, LED display, etc), if
