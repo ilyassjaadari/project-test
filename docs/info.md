@@ -8,8 +8,8 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
+the design is a test for Wokwi platform 
 
-Explain how your project works
 
 ## How to test
 
